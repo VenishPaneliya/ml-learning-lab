@@ -1,4 +1,4 @@
-# ML Playground
+# ML Learning Lab
 
 This repository is my personal space to learn and practice **Machine Learning (ML)** and **Deep Learning (DL)** step by step.  
 I will be following a structured roadmap and saving all code, notebooks, and mini-projects here.
@@ -25,7 +25,7 @@ To run any notebook:
 ## 📂 Folder Structure
 
 ```
-ml-playground/
+ml-learning-lab/
 │
 ├── data       ── Raw & processed datasets
 ├── notebooks  ── Colab notebooks (step-by-step learning)
